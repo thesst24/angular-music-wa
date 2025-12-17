@@ -1,0 +1,47 @@
+.container {
+    width: 100%;
+}
+.title p {
+    font-size: 32px;
+    color: #fff;
+    font-weight: 800;
+}
+
+.header-ls-trending p {
+    display: flex;
+    color: #fff;
+}
+
+.list-trending {
+    display: flex;
+    align-items: center;
+}
+
+.list-trending .list-num {
+    font-size: 24px;
+    color: #fff;
+    font-weight: 800;
+}
+.list-trending .song {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.content-list {
+    margin-left: 45px;
+    display: flex;
+    background-color: #1e1e1e ;
+    color: #fff;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 5px;
+    width: 100%;
+}
+.content-list p {
+    font-size: 16px;
+    color: #fff;
+}
+.header-ls-trending {
+    color: #fff;
+    font-size: 16px;
+}

@@ -12,5 +12,4 @@ import { Main } from "./main/main";
 export class App {
   protected readonly title = signal('project-music');
 
-  imageUrl = '/public/favicon.icon';
 }
