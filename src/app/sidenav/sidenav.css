@@ -1,0 +1,80 @@
+.container-sidenav {
+    width: 100%;
+    background-color: #181818;
+    padding: 48px 32px 48px 64px;
+    color: white; 
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    height: 100vh;
+}
+.icon-menu {
+    font-size: 16px;
+}
+
+.title-menu {
+    color: #ee10b0;
+    font-size: 12px;
+    font-weight: 200;
+}
+.logo p{
+    background-image: linear-gradient(to right ,#ee10b0 , #0e9eef);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 32px;
+    font-weight: 500;
+}
+.menu-con .menu ul {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    list-style-type: none;
+    li {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+}
+.side-menu ul li a{
+    color: #fff;
+    text-decoration: none;
+}
+.menu-con {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.side-menu ul li:hover{
+    background-color: #ee10b0;
+    border-radius: 9px;
+    padding: 8px;
+    font-size: 24px;
+    cursor: pointer;
+    .icon-menu {
+        font-size: 24px;
+    }
+}
+.lib-menu li a{
+    text-decoration: none;
+    color: #fff;
+}
+.lib-menu li a:hover{
+    text-decoration: underline;
+}
+.play-list-fav-menu li a {
+    text-decoration: none;
+    color: #fff;
+}
+.play-list-fav-menu li a:hover {
+    text-decoration: underline;
+}
+.gen-menu li a{
+    color: #fff;
+    text-decoration: none;
+}
+.gen-menu li:hover {
+    color: #ee10b0;
+    a {
+        color: #ee10b0;
+    }
+}
