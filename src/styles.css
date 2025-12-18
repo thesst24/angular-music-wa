@@ -8,8 +8,10 @@
     box-sizing: border-box;
 }
 body {
-    font-family: "Vazirmatn", sans-serif; 
+    font-family: "Vazirmatn", sans-serif;
+    color: #fff; 
 }
 :root {
     --font-size: 16px;
+    --font-title: 32px;
 }

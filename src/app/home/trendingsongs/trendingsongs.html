@@ -1,26 +1,31 @@
-<div class="container">
+<div class="music-card">
+
+  <h2>Trending <span>Songs</span></h2>
+
+  <div class="header">
+    <span></span>
+    <span></span>
+    <span>Release Date</span>
+    <span>Album</span>
+    <span>Time</span>
+  </div>
+
+  <div class="row" *ngFor="let song of dataListTrending">
+    <span class="rank">{{ song.rank }}</span>
+
     <div class="title">
-        <p>Trending<span style="color:#ee10b0;"> Songs </span></p>
+      <img [src]="song.img" alt="">
+      <div>
+        <strong>{{ song.music }}</strong>
+        <small>{{ song.name }}</small>
+      </div>
     </div>
 
-    <div class="list-trending-con">
-        <div class="header-ls-trending" *ngFor="let head of headerListSong">
-            <p></p>
-        </div>
-        <div class="list-tren">
-            <p class="list-num">#1</p>
-            <div class="content-list">
-            <div class="song">
-                <img src="trendingsong1.png" alt="tren1" />
-                <div class="name-trending">
-                    <p style="font-size: 20px;font-weight: 600;">Sorfcore</p>
-                    <p style="font-size: 12px;font-weight: 100;">The neighberhood</p>
-                </div>
-            </div>
-            <P>Nov 4, 2023</P>
-            <p>Hoar to imfsdfasf</p>
-            <p>3:26</p>
-            </div>
-        </div>
-    </div>
+    <span>{{ song.date }}</span>
+    <span>{{ song.album }}</span>
+    <span>{{ song.time }}</span>
+  </div>
+
+  <button class="view-all">+ View All</button>
+
 </div>

@@ -1,0 +1,15 @@
+<div class="container">
+    <div class="title">
+        <p>Mood<span style="color:#ee10b0;"> Playlist </span></p>
+    </div>
+    <div class="music-con">
+        <div class="music-card" *ngFor="let list of dataMoodplaylist">
+            <img [src]="list.image" alt="top1">
+            <h5>{{list.music}}</h5>
+        </div>
+        <div class="view-all">
+            <i class="pi pi-plus icon-view"></i>
+            <p>View All</p>
+        </div>
+    </div>
+</div>

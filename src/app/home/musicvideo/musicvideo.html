@@ -1,0 +1,19 @@
+<div class="container">
+    <div class="title">
+        <p>Music<span style="color:#ee10b0;"> Video </span></p>
+    </div>
+    <div class="music-con">
+        <div class="music-card" *ngFor="let list of dataMusic">
+            <img [src]="list.image" alt="top1">
+            <h5>{{list.music}}</h5>
+            <div class="view-name">
+                <p>{{list.name}}</p>
+                <p>{{list.view}} views</p>
+            </div>
+        </div>
+        <div class="view-all">
+            <i class="pi pi-plus icon-view"></i>
+            <p>View All</p>
+        </div>
+    </div>
+</div>

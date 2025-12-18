@@ -1,47 +1,79 @@
-.container {
-    width: 100%;
-}
-.title p {
-    font-size: 32px;
-    color: #fff;
-    font-weight: 800;
+.music-card {
+  color: #fff;
+  padding: 24px;
+  border-radius: 14px;
 }
 
-.header-ls-trending p {
-    display: flex;
-    color: #fff;
+h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
 }
 
-.list-trending {
-    display: flex;
-    align-items: center;
+h2 span {
+  color: #ff2da1;
 }
 
-.list-trending .list-num {
-    font-size: 24px;
-    color: #fff;
-    font-weight: 800;
+.header, .row {
+  display: grid;
+  grid-template-columns: 50px 2fr 1fr 2fr 60px;
+  align-items: center;
 }
-.list-trending .song {
-    display: flex;
-    align-items: center;
-    gap: 16px;
+
+.header {
+  color: #aaa;
+  font-size: 14px;
+  margin-bottom: 12px;
 }
-.content-list {
-    margin-left: 45px;
-    display: flex;
-    background-color: #1e1e1e ;
-    color: #fff;
-    align-items: center;
-    justify-content: space-between;
-    border-radius: 5px;
-    width: 100%;
+
+.row {
+  padding: 12px 0;
+  margin: 10px 0;
+  border-radius: 10px;
 }
-.content-list p {
-    font-size: 16px;
-    color: #fff;
+
+.row:hover {
+  background: #1a1a1a;
 }
-.header-ls-trending {
-    color: #fff;
-    font-size: 16px;
+
+.rank {
+  color: #bbb;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.title img {
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.title small {
+  display: block;
+  color: #888;
+  font-size: 13px;
+}
+
+.heart {
+  color: #ff2da1;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.view-all {
+  margin-top: 18px;
+  padding: 10px 20px;
+  background: #1f1f1f;
+  border: none;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.view-all:hover {
+  background: #2b2b2b;
 }

@@ -1,0 +1,13 @@
+<div class="container">
+    <h2>Popular<span>Artists</span></h2>
+    <div class="artists">
+        <div class="card-artists" *ngFor="let pop of dataPopularArt">
+            <img [src]="pop.img" alt="pop1">
+            <p>{{pop.name}}</p>
+        </div>
+        <div class="view-all">
+            <i class="pi pi-plus icon-view"></i>
+            <p>View All</p>
+        </div>
+    </div>
+</div>
