@@ -1,0 +1,26 @@
+<div class="wrapper">
+    <form action="">
+        <h1>Register</h1>     
+        <div class="input-box">
+            <input type="text" [(ngModel)]="form.username" placeholder="Username" name="usernaem" required >
+            <i class="pi pi-user icon"></i>
+        </div>
+        <div class="input-box">
+            <input type="email" [(ngModel)]="form.email" placeholder="email" name="email" required >
+            <i class="pi pi-lock icon"></i>
+        </div>
+         <div class="input-box">
+            <input type="password" [(ngModel)]="form.password" placeholder="Password" name="password" required >
+            <i class="pi pi-lock icon"></i>
+        </div>
+
+    </form>
+
+    <button (click)="register()" class="btn">Register</button>
+
+    <div class="login">
+        <p> Already have an account?
+            <a routerLink="login">Login</a>
+        </p>
+    </div>
+</div>

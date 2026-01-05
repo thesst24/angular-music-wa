@@ -1,5 +1,6 @@
 /* You can add global styles to this file, and also import other style files */
 @import "primeicons/primeicons.css";
+@import 'tailwindcss';
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap');
 
 * {
@@ -10,6 +11,13 @@
 body {
     font-family: "Vazirmatn", sans-serif;
     color: #fff; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url('https://images.rawpixel.com/image_social_landscape/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcm0yNTEtYXVtLTE0LmpwZw.jpg');
+    background-position: center;
+    background-size: cover;
 }
 :root {
     --font-size: 16px;

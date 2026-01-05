@@ -1,0 +1,46 @@
+.container {
+    width: 100%;
+}
+
+.title p {
+    color: white;
+    font-size: var(--font-title);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.music-con {
+    display: flex;
+    gap: 24px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.music-card {
+    background-color: #1f1f1f;
+    display: flex;
+    flex-direction: column;
+    width: 175px;
+    justify-content: space-between;
+    padding: 4px 15px;
+    border-radius: 10px;
+}
+.music-card h5 {
+    margin-top: 8px;
+    color: #fff;
+    font-weight: 300;
+    font-size: var(--font-size);
+}
+.view-all {
+    text-align: center;
+}
+
+.view-all .icon-view {
+    background-color:#1e1e1e;
+    border-radius: 50%;
+    padding: 18px;
+    color: #fff;
+}
+.view-all p {
+    color: #fff;
+    font-size: var(--font-size);
+}

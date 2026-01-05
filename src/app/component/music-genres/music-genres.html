@@ -1,0 +1,15 @@
+<div class="container">
+    <div class="title">
+        <p class="text-[32px] font-bold">Music <span class="text-[#ee10b0]">Genres</span></p>
+    </div>
+    <div class="content bg-blue-400" class="flex w-full justify-between items-center" >
+        <div *ngFor="let listmg of dataMusicGenres" class="">
+            <img [src]="listmg.image" alt="music">
+        </div>
+
+        <div class="view-all text-center cursor-pointer">
+            <i class="pi pi-plus bg-[#1e1e1e] rounded-[50%] hover:bg-gray-500 text-white" style="padding: 18px;"></i>
+            <p class="text-nowrap">View All</p>
+        </div>
+
+</div>

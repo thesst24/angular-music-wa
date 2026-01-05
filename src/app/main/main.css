@@ -1,5 +1,6 @@
 .container {
     padding: 48px 64px 48px 24px;
     height: auto;
-    background-color: #181818;;
+    background-color: #181818;
+    width: 100%;
 }
